@@ -1,0 +1,57 @@
+/* Design tokens reverse-engineered from reference stylesheet (/assets/index-C-rUFgM2.css) */
+
+:root {
+  --primary-color: #edf0f4;
+  --side-menu-color: #000000;
+  --section-background: #ffffff;
+  --card-background: #ffffff;
+  --icons-background: #1e1f21;
+  --main-text: #000000;
+  --sub-text: #838485;
+  --btn-border: #000000;
+  --header-glass: rgba(255, 255, 255, 0.72);
+  --badge-glass: rgba(255, 255, 255, 0.78);
+  --badge-text: #000000;
+  --shadow-soft: 0 20px 50px rgba(0, 0, 0, 0.08);
+  --overlay-scrim: rgba(15, 18, 22, 0.08);
+
+  /* Accent palette from reference skills & tool pills */
+  --accent-lime: #bce70c;
+  --accent-pink: #ff759c;
+  --accent-mint: #00cc97;
+  --accent-yellow: #ffdb59;
+  --accent-purple: #6f39fd;
+  --accent-blue: #31a8ff;
+  --accent-magenta: #ff61f6;
+
+  --accent-mint-soft: rgba(0, 204, 151, 0.1);
+  --accent-blue-soft: rgba(49, 168, 255, 0.1);
+  --accent-magenta-soft: rgba(255, 97, 246, 0.1);
+  --accent-yellow-soft: rgba(255, 219, 89, 0.14);
+  --accent-pink-soft: rgba(255, 117, 156, 0.12);
+  --accent-lime-soft: rgba(188, 231, 12, 0.16);
+  --accent-purple-soft: rgba(111, 57, 253, 0.12);
+
+  /* Layout metrics */
+  --radius-outer: 30px;
+  --radius-inner: 20px;
+  --radius-btn: 20px;
+  --gap-section: 30px;
+  --font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+}
+
+body.dark-mode {
+  --primary-color: #000000;
+  --side-menu-color: #1e1f21;
+  --section-background: #1e1f21;
+  --card-background: #1e1f21;
+  --icons-background: #000000;
+  --main-text: #ffffff;
+  --sub-text: #9a9b9d;
+  --btn-border: #ffffff;
+  --header-glass: rgba(30, 31, 33, 0.72);
+  --badge-glass: rgba(30, 31, 33, 0.78);
+  --badge-text: #ffffff;
+  --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.42);
+  --overlay-scrim: rgba(0, 0, 0, 0.28);
+}
