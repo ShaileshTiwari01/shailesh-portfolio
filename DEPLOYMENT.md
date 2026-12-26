@@ -4,9 +4,11 @@
 - **GitHub Account:** `https://github.com/ShaileshTiwari01`
 - **GitHub Repository:** `https://github.com/ShaileshTiwari01/shailesh-portfolio`
 - **Production Branch:** `main`
-- **Vercel Team / Account:** `https://vercel.com/shailesh-tiwari-s-projects`
-- **Vercel Project Name:** `shailesh-portfolio` *(Pending Vercel sign-in & import)*
-- **Production Website URL:** `Pending initial Vercel deployment`
+- **Vercel Team / Scope:** `https://vercel.com/shailesh-tiwari-s-projects` (`team_AAK1lX5gCe9A5Cx8dz1knsOd`)
+- **Vercel Project Name:** `shailesh-portfolio` (`prj_PehOizJooRPUFc51By6JcusR1NUS`)
+- **Production Website URL:** `https://shailesh-portfolio-puce.vercel.app`
+- **Branch Alias (`main`):** `https://shailesh-portfolio-git-main-shailesh-tiwari-s-projects.vercel.app`
+- **Deployment Protection:** Production is **public**; Preview deployments require Vercel login (`ssoProtection: preview`).
 
 ---
 
@@ -15,7 +17,6 @@
 - **Install Command:** `npm install`
 - **Build Command:** `npm run build`
 - **Output Directory:** `dist`
-- **Node Version:** `20.x` or `24.x` (local built on `v24.18.0`)
 - **SPA Routing & Caching:** Configured in `vercel.json`
 
 ## Environment Variables
@@ -27,7 +28,7 @@ No secret environment variables are required for the current build.
 
 ## Automatic Deployment Workflow
 - **Production (`main`):** Every push to `main` triggers an automatic Vercel production build & deployment.
-- **Preview Branches:** Any feature/development branch pushed to GitHub automatically gets an isolated Vercel Preview URL.
+- **Preview Branches:** Any feature/development branch pushed to GitHub automatically gets an isolated Vercel Preview URL (protected by Vercel SSO).
 
 ### Permanent Future Update Workflow (via Antigravity)
 1. Request a change in chat.
@@ -41,7 +42,7 @@ No secret environment variables are required for the current build.
 ---
 
 ## Troubleshooting
-- **Build fails on Vercel:** Run `npm run build` locally and check Vercel deployment logs for missing imports or case-sensitive asset paths (`/assets/...`).
+- **Build fails on Vercel:** Run `npm run build` locally and inspect Vercel deployment logs for missing imports or case-sensitive asset paths (`/assets/...`).
 - **404 on direct route:** Confirm `vercel.json` is committed in the repo root.
 - **Asset/PDF not updating:** Hard-refresh (`Ctrl+Shift+R`) because `vercel.json` sets immutable cache headers under `/assets/`.
 - **Roll back a bad deploy:** Use Vercel Dashboard → Deployments → select the last healthy deployment → **Instant Rollback**.

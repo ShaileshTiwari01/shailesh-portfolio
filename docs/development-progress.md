@@ -10,4 +10,4 @@
 - [x] **Stage 8 – Contact & Footer**: Single-place email + `mailto:` validated form, verified LinkedIn & personal Instagram (`@shailesh___tiwari`) only, clean footer.
 - [x] **Stage 9 – Animations & Responsive Refinement**: Reduced-motion, mobile header theme toggle, scrollspy precision, smooth Swiper fade, clean focus outlines.
 - [x] **Stage 10 – Quality Assurance**: Passed Desktop (`1440×900` Light/Dark), Tablet (`900×800`), Mobile (`390×844`), and Small Mobile (`360×740`) — 0 console errors, all images & PDFs `200 OK`; final 3 minor polish bugs fixed (email wrapping, drawer `X` button, drawer `Escape` close).
-- [ ] **Stage 11 – Final Approval and Deployment**: GitHub (`ShaileshTiwari01/shailesh-portfolio`, `main`) connecting now; awaiting Vercel sign-in to link & deploy on `shailesh-tiwari-s-projects`.
+- [x] **Stage 11 – Final Approval and Deployment**: GitHub (`https://github.com/ShaileshTiwari01/shailesh-portfolio`, `main`) and Vercel (`shailesh-portfolio` under `shailesh-tiwari-s-projects`) linked with auto-deploys enabled. Production URL live at `https://shailesh-portfolio-puce.vercel.app`.
